@@ -1,6 +1,6 @@
 ## Hello
 
-I'm Nava, a computer science student at UNSW. Based in Sydney, busy day-to-tday with study for my final year at university and teaching first year students at Macquarie University.
+I'm Nava, a computer science student at UNSW. Based in Sydney, busy day-to-day with study for the final year of my Bachelors and teaching first year students at Macquarie University.
 
 Mainly a fan of frontend using tools like React, Typescript, JS, Tailwind CSS and Figma for designing. 
 
